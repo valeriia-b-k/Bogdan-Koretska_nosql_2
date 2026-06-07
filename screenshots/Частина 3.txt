@@ -1,0 +1,271 @@
+(.venv) PS C:\Projects\NoSql\Bogdan-Koretska_nosql_2> python scripts/04_search.py
+Loading model: allenai/specter2_base
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Loading local dataset...
+Loading local embeddings...
+Dataset rows: 10000
+Embeddings shape: (10000, 768)
+
+==========================================================================================
+Semantic search query: teaching machines to recognize objects in pictures
+==========================================================================================
+
+#1
+ID: paper_7953
+Score: 0.8423
+Title: Encoding Candlesticks as Images for Patterns Classification Using   Convolutional Neural Networks
+Category: cs.CE
+Year: 2019.0
+Abstract: Candlestick charts display the high, low, opening, and closing prices in a specific period. Candlestick patterns emerge because human actions and reactions are patterned and continuously replicate. These patterns capture information on the candles. According to Thomas Bulkowski's Encyclopedia of Can...
+
+#2
+ID: paper_3588
+Score: 0.8393
+Title: A Hierarchical Grocery Store Image Dataset with Visual and Semantic   Labels
+Category: cs.CV
+Year: 2019.0
+Abstract: Image classification models built into visual support systems and other assistive devices need to provide accurate predictions about their environment. We focus on an application of assistive technology for people with visual impairments, for daily activities such as shopping or cooking. In this pap...
+
+#3
+ID: paper_3787
+Score: 0.8366
+Title: Machine Teaching in Hierarchical Genetic Reinforcement Learning:   Curriculum Design of Reward Functions for Swarm Shepherding
+Category: cs.AI
+Year: 2019.0
+Abstract: The design of reward functions in reinforcement learning is a human skill that comes with experience. Unfortunately, there is not any methodology in the literature that could guide a human to design the reward function or to allow a human to transfer the skills developed in designing reward function...
+
+#4
+ID: paper_5792
+Score: 0.8357
+Title: Image Transformation can make Neural Networks more robust against   Adversarial Examples
+Category: cs.CV
+Year: 2019.0
+Abstract: Neural networks are being applied in many tasks related to IoT with encouraging results. For example, neural networks can precisely detect human, objects and animal via surveillance camera for security purpose. However, neural networks have been recently found vulnerable to well-designed input sampl...
+
+#5
+ID: paper_7436
+Score: 0.8342
+Title: Phoneme-Based Persian Speech Recognition
+Category: cs.SD
+Year: 2019.0
+Abstract: Undoubtedly, one of the most important issues in computer science is intelligent speech recognition. In these systems, computers try to detect and respond to the speeches they are listening to, like humans. In this research, presenting of a suitable method for the diagnosis of Persian phonemes by AI...
+
+==========================================================================================
+Filtered search A: cs.LG and year >= 2019 | query: reinforcement learning
+==========================================================================================
+
+#1
+ID: paper_8563
+Score: 0.8648
+Title: Amplifying the Imitation Effect for Reinforcement Learning of UCAV's   Mission Execution
+Category: cs.LG
+Year: 2019.0
+Abstract: This paper proposes a new reinforcement learning (RL) algorithm that enhances exploration by amplifying the imitation effect (AIE). This algorithm consists of self-imitation learning and random network distillation algorithms. We argue that these two algorithms complement each other and that combini...
+
+#2
+ID: paper_4132
+Score: 0.8623
+Title: Optimal Decision-Making in Mixed-Agent Partially Observable Stochastic   Environments via Reinforcement Learning
+Category: cs.LG
+Year: 2019.0
+Abstract: Optimal decision making with limited or no information in stochastic environments where multiple agents interact is a challenging topic in the realm of artificial intelligence. Reinforcement learning (RL) is a popular approach for arriving at optimal strategies by predicating stimuli, such as the re...
+
+#3
+ID: paper_8060
+Score: 0.8613
+Title: Representation Learning on Graphs: A Reinforcement Learning Application
+Category: cs.LG
+Year: 2019.0
+Abstract: In this work, we study value function approximation in reinforcement learning (RL) problems with high dimensional state or action spaces via a generalized version of representation policy iteration (RPI). We consider the limitations of proto-value functions (PVFs) at accurately approximating the val...
+
+#4
+ID: paper_3123
+Score: 0.8542
+Title: Complementary reinforcement learning towards explainable agents
+Category: cs.LG
+Year: 2019.0
+Abstract: Reinforcement learning (RL) algorithms allow agents to learn skills and strategies to perform complex tasks without detailed instructions or expensive labelled training examples. That is, RL agents can learn, as we learn. Given the importance of learning in our intelligence, RL has been thought to b...
+
+#5
+ID: paper_9710
+Score: 0.8522
+Title: A Short Survey on Probabilistic Reinforcement Learning
+Category: cs.LG
+Year: 2019.0
+Abstract: A reinforcement learning agent tries to maximize its cumulative payoff by interacting in an unknown environment. It is important for the agent to explore suboptimal actions as well as to pick actions with highest known rewards. Yet, in sensitive domains, collecting more data with exploration is not ...
+
+==========================================================================================
+Filtered search B: year < 2015 | query: quantum field theory
+==========================================================================================
+
+#1
+ID: paper_2894
+Score: 0.8776
+Title: Discrete and Continuum Quantum Gravity
+Category: hep-th
+Year: 2007.0
+Abstract: I review discrete and continuum approaches to quantized gravity based on the covariant Feynman path integral approach....
+
+#2
+ID: paper_806
+Score: 0.8697
+Title: Nuclear forces from chiral effective field theory
+Category: nucl-th
+Year: 2007.0
+Abstract: In this lecture series, I present the recent progress in our understanding of nuclear forces in terms of chiral effective field theory....
+
+#3
+ID: paper_96
+Score: 0.8621
+Title: Conformal Field Theory and Operator Algebras
+Category: math-ph
+Year: 2007.0
+Abstract: We review recent progress in operator algebraic approach to conformal quantum field theory. Our emphasis is on use of representation theory in classification theory. This is based on a series of joint works with R. Longo....
+
+#4
+ID: paper_1544
+Score: 0.8532
+Title: Supersymmetric Field Theory Based on Generalized Uncertainty Principle
+Category: hep-th
+Year: 2007.0
+Abstract: We construct a quantum theory of free fermion field based on the generalized uncertainty principle using supersymmetry as a guiding principle. A supersymmetric field theory with a real scalar field and a Majorana fermion field is given explicitly and we also find that the supersymmetry algebra is de...
+
+#5
+ID: paper_2108
+Score: 0.8527
+Title: ABCD and ODEs
+Category: hep-th
+Year: 2007.0
+Abstract: We outline a relationship between conformal field theories and spectral problems of ordinary differential equations, and discuss its generalisation to models related to classical Lie algebras....
+
+==========================================================================================
+Local metric comparison: Cosine similarity
+==========================================================================================
+
+#1
+paper_5457
+Score: 0.8697
+Title: Image Recognition of Tea Leaf Diseases Based on Convolutional Neural   Network
+Category: cs.CV
+Year: 2019
+Abstract: In order to identify and prevent tea leaf diseases effectively, convolution neural network (CNN) was used to realize the image recognition of tea disease leaves. Firstly, image segmentation and data enhancement are used to preprocess the images, and then these images were input into the network for ...
+
+#2
+paper_8040
+Score: 0.8673
+Title: Optimization Problems for Machine Learning: A Survey
+Category: math.OC
+Year: 2019
+Abstract: This paper surveys the machine learning literature and presents in an optimization framework several commonly used machine learning approaches. Particularly, mathematical optimization models are presented for regression, classification, clustering, deep learning, and adversarial learning, as well as...
+
+#3
+paper_7025
+Score: 0.8620
+Title: RNNSecureNet: Recurrent neural networks for Cyber security use-cases
+Category: cs.CR
+Year: 2019
+Abstract: Recurrent neural network (RNN) is an effective neural network in solving very complex supervised and unsupervised tasks. There has been a significant improvement in RNN field such as natural language processing, speech processing, computer vision and other multiple domains. This paper deals with RNN...
+
+#4
+paper_5217
+Score: 0.8615
+Title: Face Recognition System
+Category: cs.CV
+Year: 2019
+Abstract: Deep learning is one of the new and important branches in machine learning. Deep learning refers to a set of algorithms that solve various problems such as images and texts by using various machine learning algorithms in multi-layer neural networks. Deep learning can be classified as a neural networ...
+
+#5
+paper_7092
+Score: 0.8570
+Title: Iterative Deep Learning Based Unbiased Stereology With Human-in-the-Loop
+Category: cs.CV
+Year: 2019
+Abstract: Lack of enough labeled data is a major problem in building machine learning based models when the manual annotation (labeling) is error-prone, expensive, tedious, and time-consuming. In this paper, we introduce an iterative deep learning based method to improve segmentation and counting of cells bas...
+
+==========================================================================================
+Local metric comparison: Dot product
+==========================================================================================
+
+#1
+paper_5457
+Score: 0.8697
+Title: Image Recognition of Tea Leaf Diseases Based on Convolutional Neural   Network
+Category: cs.CV
+Year: 2019
+Abstract: In order to identify and prevent tea leaf diseases effectively, convolution neural network (CNN) was used to realize the image recognition of tea disease leaves. Firstly, image segmentation and data enhancement are used to preprocess the images, and then these images were input into the network for ...
+
+#2
+paper_8040
+Score: 0.8673
+Title: Optimization Problems for Machine Learning: A Survey
+Category: math.OC
+Year: 2019
+Abstract: This paper surveys the machine learning literature and presents in an optimization framework several commonly used machine learning approaches. Particularly, mathematical optimization models are presented for regression, classification, clustering, deep learning, and adversarial learning, as well as...
+
+#3
+paper_7025
+Score: 0.8620
+Title: RNNSecureNet: Recurrent neural networks for Cyber security use-cases
+Category: cs.CR
+Year: 2019
+Abstract: Recurrent neural network (RNN) is an effective neural network in solving very complex supervised and unsupervised tasks. There has been a significant improvement in RNN field such as natural language processing, speech processing, computer vision and other multiple domains. This paper deals with RNN...
+
+#4
+paper_5217
+Score: 0.8615
+Title: Face Recognition System
+Category: cs.CV
+Year: 2019
+Abstract: Deep learning is one of the new and important branches in machine learning. Deep learning refers to a set of algorithms that solve various problems such as images and texts by using various machine learning algorithms in multi-layer neural networks. Deep learning can be classified as a neural networ...
+
+#5
+paper_7092
+Score: 0.8570
+Title: Iterative Deep Learning Based Unbiased Stereology With Human-in-the-Loop
+Category: cs.CV
+Year: 2019
+Abstract: Lack of enough labeled data is a major problem in building machine learning based models when the manual annotation (labeling) is error-prone, expensive, tedious, and time-consuming. In this paper, we introduce an iterative deep learning based method to improve segmentation and counting of cells bas...
+
+==========================================================================================
+Local metric comparison: L2 distance
+==========================================================================================
+
+#1
+paper_5457
+Score: 0.5104
+Title: Image Recognition of Tea Leaf Diseases Based on Convolutional Neural   Network
+Category: cs.CV
+Year: 2019
+Abstract: In order to identify and prevent tea leaf diseases effectively, convolution neural network (CNN) was used to realize the image recognition of tea disease leaves. Firstly, image segmentation and data enhancement are used to preprocess the images, and then these images were input into the network for ...
+
+#2
+paper_8040
+Score: 0.5152
+Title: Optimization Problems for Machine Learning: A Survey
+Category: math.OC
+Year: 2019
+Abstract: This paper surveys the machine learning literature and presents in an optimization framework several commonly used machine learning approaches. Particularly, mathematical optimization models are presented for regression, classification, clustering, deep learning, and adversarial learning, as well as...
+
+#3
+paper_7025
+Score: 0.5254
+Title: RNNSecureNet: Recurrent neural networks for Cyber security use-cases
+Category: cs.CR
+Year: 2019
+Abstract: Recurrent neural network (RNN) is an effective neural network in solving very complex supervised and unsupervised tasks. There has been a significant improvement in RNN field such as natural language processing, speech processing, computer vision and other multiple domains. This paper deals with RNN...
+
+#4
+paper_5217
+Score: 0.5262
+Title: Face Recognition System
+Category: cs.CV
+Year: 2019
+Abstract: Deep learning is one of the new and important branches in machine learning. Deep learning refers to a set of algorithms that solve various problems such as images and texts by using various machine learning algorithms in multi-layer neural networks. Deep learning can be classified as a neural networ...
+
+#5
+paper_7092
+Score: 0.5347
+Title: Iterative Deep Learning Based Unbiased Stereology With Human-in-the-Loop
+Category: cs.CV
+Year: 2019
+Abstract: Lack of enough labeled data is a major problem in building machine learning based models when the manual annotation (labeling) is error-prone, expensive, tedious, and time-consuming. In this paper, we introduce an iterative deep learning based method to improve segmentation and counting of cells bas...

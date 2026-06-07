@@ -1,0 +1,483 @@
+
+(.venv) PS C:\Projects\NoSql\Bogdan-Koretska_nosql_2> python scripts/06_hybrid_search.py
+Loading dataset...
+Loaded rows: 10000
+Building BM25 corpus...
+BM25 index is ready.
+Loading model: allenai/specter2_base
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Connecting to Pinecone...
+
+
+####################################################################################################
+QUERY: BERT fine-tuning
+####################################################################################################
+
+====================================================================================================
+Top-5 BM25 results
+====================================================================================================
+
+#1
+ID: paper_7999
+BM25 score: 13.8553
+Title: Assessing BERT's Syntactic Abilities
+Authors: Goldberg Yoav
+Category: cs.CL
+Year: 2019
+Abstract: I assess the extent to which the recently introduced BERT model captures English syntactic phenomena, using (1) naturally-occurring subject-verb agreement stimuli; (2) "coloreless green ideas" subject-verb agreement stimuli, in which content words in natural sentences are randomly replaced with words sharing the same part-of-speech and inflection; ...
+
+#2
+ID: paper_6829
+BM25 score: 12.8285
+Title: Passage Re-ranking with BERT
+Authors: Nogueira Rodrigo, Cho Kyunghyun
+Category: cs.IR
+Year: 2019
+Abstract: Recently, neural models pretrained on a language modeling task, such as ELMo (Peters et al., 2017), OpenAI GPT (Radford et al., 2018), and BERT (Devlin et al., 2018), have achieved impressive results on various natural language processing tasks such as question-answering and natural language inference. In this paper, we describe a simple re-impleme...
+
+#3
+ID: paper_7020
+BM25 score: 10.6213
+Title: Exploring Transfer Learning for Low Resource Emotional TTS
+Authors: Tits Noé, Haddad Kevin El, Dutoit Thierry
+Category: cs.SD
+Year: 2019
+Abstract: During the last few years, spoken language technologies have known a big improvement thanks to Deep Learning. However Deep Learning-based algorithms require amounts of data that are often difficult and costly to gather. Particularly, modeling the variability in speech of different speakers, different styles or different emotions with few data remai...
+
+#4
+ID: paper_6185
+BM25 score: 9.6192
+Title: Linguistic Analysis of Pretrained Sentence Encoders with Acceptability   Judgments
+Authors: Warstadt Alex, Bowman Samuel R.
+Category: cs.CL
+Year: 2019
+Abstract: Recent work on evaluating grammatical knowledge in pretrained sentence encoders gives a fine-grained view of a small number of phenomena. We introduce a new analysis dataset that also has broad coverage of linguistic phenomena. We annotate the development set of the Corpus of Linguistic Acceptability (CoLA; Warstadt et al., 2018) for the presence o...
+
+#5
+ID: paper_5101
+BM25 score: 9.4939
+Title: (Non-)uniqueness of Einstein-Palatini Gravity
+Authors: Janssen Bert, Jimenez-Cano Alejandro, Orejuela Jose Alberto, Sanchez-Moreno Pablo
+Category: gr-qc
+Year: 2019
+Abstract: We analyse the most general connection allowed by Einstein-Hilbert theory in Palatini formalism. We also consider a matter lagrangian independent of the affine connection. We show that any solution of the equation of the connection is essentially Levi-Civita up to a term that contains an undetermined 1-form. Finally, it is proved that these connect...
+
+====================================================================================================
+Top-5 Vector search results
+====================================================================================================
+
+#1
+ID: paper_3597
+Vector score: 0.8640
+Title: Efficient Evolutionary Methods for Game Agent Optimisation: Model-Based   is Best
+Authors: Lucas Simon M., Liu Jialin, Bravi Ivan, Gaina Raluca D., Woodward John, Volz Vanessa, Perez-Liebana Diego
+Category: cs.AI
+Year: 2019
+Abstract: This paper introduces a simple and fast variant of Planet Wars as a test-bed for statistical planning based Game AI agents, and for noisy hyper-parameter optimisation. Planet Wars is a real-time strategy game with simple rules but complex game-play. The variant introduced in this paper is designed for speed to enable efficient experimentation, and ...
+
+#2
+ID: paper_8140
+Vector score: 0.8585
+Title: Evolutionarily-Curated Curriculum Learning for Deep Reinforcement   Learning Agents
+Authors: Green Michael Cerny, Sergent Benjamin, Shandilya Pushyami, Kumar Vibhor
+Category: cs.AI
+Year: 2019
+Abstract: In this paper we propose a new training loop for deep reinforcement learning agents with an evolutionary generator. Evolutionary procedural content generation has been used in the creation of maps and levels for games before. Our system incorporates an evolutionary map generator to construct a training curriculum that is evolved to maximize loss wi...
+
+#3
+ID: paper_2535
+Vector score: 0.8533
+Title: Introduction to Phase Transitions in Random Optimization Problems
+Authors: Monasson Remi
+Category: cond-mat.stat-mech
+Year: 2007
+Abstract: Notes of the lectures delivered in Les Houches during the Summer School on Complex Systems (July 2006)....
+
+#4
+ID: paper_6437
+Vector score: 0.8509
+Title: Econophysics: Still fringe after 30 years?
+Authors: Bouchaud Jean-Philippe
+Category: physics.soc-ph
+Year: 2019
+Abstract: Some personal reflections on the past and future of "econophysics", to appear in Europhysics News...
+
+#5
+ID: paper_4558
+Vector score: 0.8444
+Title: Generative Adversarial Networks for Financial Trading Strategies   Fine-Tuning and Combination
+Authors: Koshiyama Adriano, Firoozye Nick, Treleaven Philip
+Category: cs.LG
+Year: 2019
+Abstract: Systematic trading strategies are algorithmic procedures that allocate assets aiming to optimize a certain performance criterion. To obtain an edge in a highly competitive environment, the analyst needs to proper fine-tune its strategy, or discover how to combine weak signals in novel alpha creating manners. Both aspects, namely fine-tuning and com...
+
+====================================================================================================
+Top-5 Hybrid RRF results
+====================================================================================================
+
+#1
+ID: paper_4558
+RRF score: 0.0301
+Title: Generative Adversarial Networks for Financial Trading Strategies   Fine-Tuning and Combination
+Authors: Koshiyama Adriano, Firoozye Nick, Treleaven Philip
+Category: cs.LG
+Year: 2019
+Abstract: Systematic trading strategies are algorithmic procedures that allocate assets aiming to optimize a certain performance criterion. To obtain an edge in a highly competitive environment, the analyst needs to proper fine-tune its strategy, or discover how to combine weak signals in novel alpha creating manners. Both aspects, namely fine-tuning and com...
+
+#2
+ID: paper_7999
+RRF score: 0.0164
+Title: Assessing BERT's Syntactic Abilities
+Authors: Goldberg Yoav
+Category: cs.CL
+Year: 2019
+Abstract: I assess the extent to which the recently introduced BERT model captures English syntactic phenomena, using (1) naturally-occurring subject-verb agreement stimuli; (2) "coloreless green ideas" subject-verb agreement stimuli, in which content words in natural sentences are randomly replaced with words sharing the same part-of-speech and inflection; ...
+
+#3
+ID: paper_3597
+RRF score: 0.0164
+Title: Efficient Evolutionary Methods for Game Agent Optimisation: Model-Based   is Best
+Authors: Lucas Simon M., Liu Jialin, Bravi Ivan, Gaina Raluca D., Woodward John, Volz Vanessa, Perez-Liebana Diego
+Category: cs.AI
+Year: 2019
+Abstract: This paper introduces a simple and fast variant of Planet Wars as a test-bed for statistical planning based Game AI agents, and for noisy hyper-parameter optimisation. Planet Wars is a real-time strategy game with simple rules but complex game-play. The variant introduced in this paper is designed for speed to enable efficient experimentation, and ...
+
+#4
+ID: paper_6829
+RRF score: 0.0161
+Title: Passage Re-ranking with BERT
+Authors: Nogueira Rodrigo, Cho Kyunghyun
+Category: cs.IR
+Year: 2019
+Abstract: Recently, neural models pretrained on a language modeling task, such as ELMo (Peters et al., 2017), OpenAI GPT (Radford et al., 2018), and BERT (Devlin et al., 2018), have achieved impressive results on various natural language processing tasks such as question-answering and natural language inference. In this paper, we describe a simple re-impleme...
+
+#5
+ID: paper_8140
+RRF score: 0.0161
+Title: Evolutionarily-Curated Curriculum Learning for Deep Reinforcement   Learning Agents
+Authors: Green Michael Cerny, Sergent Benjamin, Shandilya Pushyami, Kumar Vibhor
+Category: cs.AI
+Year: 2019
+Abstract: In this paper we propose a new training loop for deep reinforcement learning agents with an evolutionary generator. Evolutionary procedural content generation has been used in the creation of maps and levels for games before. Our system incorporates an evolutionary map generator to construct a training curriculum that is evolved to maximize loss wi...
+
+
+####################################################################################################
+QUERY: Yann LeCun convolutional networks
+####################################################################################################
+
+====================================================================================================
+Top-5 BM25 results
+====================================================================================================
+
+#1
+ID: paper_5467
+BM25 score: 19.0230
+Title: Model-Predictive Policy Learning with Uncertainty Regularization for   Driving in Dense Traffic
+Authors: Henaff Mikael, Canziani Alfredo, LeCun Yann
+Category: cs.LG
+Year: 2019
+Abstract: Learning a policy using only observational data is challenging because the distribution of states it induces at execution time may differ from the distribution observed during training. We propose to train a policy by unrolling a learned model of the environment dynamics over multiple time steps while explicitly penalizing two costs: the original c...
+
+#2
+ID: paper_5207
+BM25 score: 12.6868
+Title: Stable Electromyographic Sequence Prediction During Movement Transitions   using Temporal Convolutional Networks
+Authors: Betthauser Joseph L., Krall John T., Kaliki Rahul R., Fifer Matthew S., Thakor Nitish V.
+Category: cs.CV
+Year: 2019
+Abstract: Transient muscle movements influence the temporal structure of myoelectric signal patterns, often leading to unstable prediction behavior from movement-pattern classification methods. We show that temporal convolutional network sequential models leverage the myoelectric signal's history to discover contextual temporal features that aid in correctly...
+
+#3
+ID: paper_9665
+BM25 score: 11.8416
+Title: Learning Graph Pooling and Hybrid Convolutional Operations for Text   Representations
+Authors: Gao Hongyang, Chen Yongjun, Ji Shuiwang
+Category: cs.AI
+Year: 2019
+Abstract: With the development of graph convolutional networks (GCN), deep learning methods have started to be used on graph data. In additional to convolutional layers, pooling layers are another important components of deep learning. However, no effective pooling methods have been developed for graphs currently. In this work, we propose the graph pooling (...
+
+#4
+ID: paper_8347
+BM25 score: 11.7694
+Title: Machine learning with neural networks
+Authors: Mehlig B.
+Category: cs.LG
+Year: 2019
+Abstract: These are lecture notes for a course on machine learning with neural networks for scientists and engineers that I have given at Gothenburg University and Chalmers Technical University in Gothenburg, Sweden. The material is organised into three parts: Hopfield networks, supervised learning of labeled data, and learning algorithms for unlabeled data ...
+
+#5
+ID: paper_4150
+BM25 score: 11.3699
+Title: Graph Neural Networks with convolutional ARMA filters
+Authors: Bianchi Filippo Maria, Grattarola Daniele, Livi Lorenzo, Alippi Cesare
+Category: cs.LG
+Year: 2019
+Abstract: Popular graph neural networks implement convolution operations on graphs based on polynomial spectral filters. In this paper, we propose a novel graph convolutional layer inspired by the auto-regressive moving average (ARMA) filter that, compared to polynomial ones, provides a more flexible frequency response, is more robust to noise, and better ca...
+
+====================================================================================================
+Top-5 Vector search results
+====================================================================================================
+
+#1
+ID: paper_3101
+Vector score: 0.8802
+Title: Handwritten Indic Character Recognition using Capsule Networks
+Authors: Mandal Bodhisatwa, Dubey Suvam, Ghosh Swarnendu, Sarkhel Ritesh, Das Nibaran
+Category: cs.CV
+Year: 2019
+Abstract: Convolutional neural networks(CNNs) has become one of the primary algorithms for various computer vision tasks. Handwritten character recognition is a typical example of such task that has also attracted attention. CNN architectures such as LeNet and AlexNet have become very prominent over the last two decades however the spatial invariance of the ...
+
+#2
+ID: paper_4234
+Vector score: 0.8736
+Title: Poincar\'e Wasserstein Autoencoder
+Authors: Ovinnikov Ivan
+Category: cs.LG
+Year: 2019
+Abstract: This work presents a reformulation of the recently proposed Wasserstein autoencoder framework on a non-Euclidean manifold, the Poincar\'e ball model of the hyperbolic space. By assuming the latent space to be hyperbolic, we can use its intrinsic hierarchy to impose structure on the learned latent space representations. We demonstrate the model in t...
+
+#3
+ID: paper_9133
+Vector score: 0.8730
+Title: Machine Learning with Clos Networks
+Authors: Whithing Timothy, Hah Thiam Khean
+Category: cs.LG
+Year: 2019
+Abstract: We present a new methodology for improving the accuracy of small neural networks by applying the concept of a clos network to achieve maximum expression in a smaller network. We explore the design space to show that more layers is beneficial, given the same number of parameters. We also present findings on how the relu nonlinearity ffects accuracy ...
+
+#4
+ID: paper_8301
+Vector score: 0.8716
+Title: Quadratic Autoencoder (Q-AE) for Low-dose CT Denoising
+Authors: Fan Fenglei, Shan Hongming, Kalra Mannudeep K., Singh Ramandeep, Qian Guhan, Getzin Matthew, Teng Yueyang, Hahn Juergen, Wang Ge
+Category: cs.LG
+Year: 2019
+Abstract: Inspired by complexity and diversity of biological neurons, our group proposed quadratic neurons by replacing the inner product in current artificial neurons with a quadratic operation on input data, thereby enhancing the capability of an individual neuron. Along this direction, we are motivated to evaluate the power of quadratic neurons in popular...
+
+#5
+ID: paper_4824
+Vector score: 0.8714
+Title: Spherical CNNs on Unstructured Grids
+Authors: Jiang Chiyu "Max", Huang Jingwei, Kashinath Karthik, Prabhat, Marcus Philip, Niessner Matthias
+Category: cs.CV
+Year: 2019
+Abstract: We present an efficient convolution kernel for Convolutional Neural Networks (CNNs) on unstructured grids using parameterized differential operators while focusing on spherical signals such as panorama images or planetary signals. To this end, we replace conventional convolution kernels with linear combinations of differential operators that are we...
+
+====================================================================================================
+Top-5 Hybrid RRF results
+====================================================================================================
+
+#1
+ID: paper_3101
+RRF score: 0.0292
+Title: Handwritten Indic Character Recognition using Capsule Networks
+Authors: Mandal Bodhisatwa, Dubey Suvam, Ghosh Swarnendu, Sarkhel Ritesh, Das Nibaran
+Category: cs.CV
+Year: 2019
+Abstract: Convolutional neural networks(CNNs) has become one of the primary algorithms for various computer vision tasks. Handwritten character recognition is a typical example of such task that has also attracted attention. CNN architectures such as LeNet and AlexNet have become very prominent over the last two decades however the spatial invariance of the ...
+
+#2
+ID: paper_7582
+RRF score: 0.0285
+Title: Soil Texture Classification with 1D Convolutional Neural Networks based   on Hyperspectral Data
+Authors: Riese Felix M., Keller Sina
+Category: cs.CV
+Year: 2019
+Abstract: Soil texture is important for many environmental processes. In this paper, we study the classification of soil texture based on hyperspectral data. We develop and implement three 1-dimensional (1D) convolutional neural networks (CNN): the LucasCNN, the LucasResNet which contains an identity block as residual network, and the LucasCoordConv with an ...
+
+#3
+ID: paper_4150
+RRF score: 0.0267
+Title: Graph Neural Networks with convolutional ARMA filters
+Authors: Bianchi Filippo Maria, Grattarola Daniele, Livi Lorenzo, Alippi Cesare
+Category: cs.LG
+Year: 2019
+Abstract: Popular graph neural networks implement convolution operations on graphs based on polynomial spectral filters. In this paper, we propose a novel graph convolutional layer inspired by the auto-regressive moving average (ARMA) filter that, compared to polynomial ones, provides a more flexible frequency response, is more robust to noise, and better ca...
+
+#4
+ID: paper_8735
+RRF score: 0.0238
+Title: A Survey of the Recent Architectures of Deep Convolutional Neural   Networks
+Authors: Khan Asifullah, Sohail Anabia, Zahoora Umme, Qureshi Aqsa Saeed
+Category: cs.CV
+Year: 2019
+Abstract: Deep Convolutional Neural Network (CNN) is a special type of Neural Networks, which has shown exemplary performance on several competitions related to Computer Vision and Image Processing. Some of the exciting application areas of CNN include Image Classification and Segmentation, Object Detection, Video Processing, Natural Language Processing, and...
+
+#5
+ID: paper_5049
+RRF score: 0.0236
+Title: Long Short-Term Memory Spatial Transformer Network
+Authors: Feng Shiyang, Chen Tianyue, Sun Hao
+Category: eess.IV
+Year: 2019
+Abstract: Spatial transformer network has been used in a layered form in conjunction with a convolutional network to enable the model to transform data spatially. In this paper, we propose a combined spatial transformer network (STN) and a Long Short-Term Memory network (LSTM) to classify digits in sequences formed by MINST elements. This LSTM-STN model has ...
+
+
+####################################################################################################
+QUERY: making computers understand human emotions from text
+####################################################################################################
+
+====================================================================================================
+Top-5 BM25 results
+====================================================================================================
+
+#1
+ID: paper_5896
+BM25 score: 23.1722
+Title: Emotion Detection using Data Driven Models
+Authors: S Naveenkumar K, R Vinayakumar, KP Soman
+Category: cs.CL
+Year: 2019
+Abstract: Text is the major method that is used for communication now a days, each and every day lots of text are created. In this paper the text data is used for the classification of the emotions. Emotions are the way of expression of the persons feelings which has an high influence on the decision making tasks. Datasets are collected which are available p...
+
+#2
+ID: paper_7592
+BM25 score: 22.8765
+Title: Sharing emotions at scale: The Vent dataset
+Authors: Lykousas Nikolaos, Patsakis Costantinos, Kaltenbrunner Andreas, Gómez Vicenç
+Category: cs.SI
+Year: 2019
+Abstract: The continuous and increasing use of social media has enabled the expression of human thoughts, opinions, and everyday actions publicly at an unprecedented scale. We present the Vent dataset, the largest annotated dataset of text, emotions, and social connections to date. It comprises more than 33 millions of posts by nearly a million of users toge...
+
+#3
+ID: paper_7467
+BM25 score: 20.0916
+Title: Fair and Unbiased Algorithmic Decision Making: Current State and Future   Challenges
+Authors: Tolan Songül
+Category: cs.LG
+Year: 2019
+Abstract: Machine learning algorithms are now frequently used in sensitive contexts that substantially affect the course of human lives, such as credit lending or criminal justice. This is driven by the idea that `objective' machines base their decisions solely on facts and remain unaffected by human cognitive biases, discriminatory tendencies or emotions. Y...
+
+#4
+ID: paper_6004
+BM25 score: 15.6733
+Title: Reverse-Engineering Satire, or "Paper on Computational Humor Accepted   Despite Making Serious Advances"
+Authors: West Robert, Horvitz Eric
+Category: cs.AI
+Year: 2019
+Abstract: Humor is an essential human trait. Efforts to understand humor have called out links between humor and the foundations of cognition, as well as the importance of humor in social engagement. As such, it is a promising and important subject of study, with relevance for artificial intelligence and human-computer interaction. Previous computational wor...
+
+#5
+ID: paper_6532
+BM25 score: 14.3850
+Title: Semi-interactive Attention Network for Answer Understanding in   Reverse-QA
+Authors: Yin Qing, Luo Guan, Zhu Xiaodong, Hu Qinghua, Wu Ou
+Category: cs.CL
+Year: 2019
+Abstract: Question answering (QA) is an important natural language processing (NLP) task and has received much attention in academic research and industry communities. Existing QA studies assume that questions are raised by humans and answers are generated by machines. Nevertheless, in many real applications, machines are also required to determine human nee...
+
+====================================================================================================
+Top-5 Vector search results
+====================================================================================================
+
+#1
+ID: paper_5896
+Vector score: 0.8691
+Title: Emotion Detection using Data Driven Models
+Authors: S Naveenkumar K, R Vinayakumar, KP Soman
+Category: cs.CL
+Year: 2019
+Abstract: Text is the major method that is used for communication now a days, each and every day lots of text are created. In this paper the text data is used for the classification of the emotions. Emotions are the way of expression of the persons feelings which has an high influence on the decision making tasks. Datasets are collected which are available p...
+
+#2
+ID: paper_6537
+Vector score: 0.8658
+Title: The Importance of Socio-Cultural Differences for Annotating and   Detecting the Affective States of Students
+Authors: Okur Eda, Aslan Sinem, Alyuz Nese, Esme Asli Arslan, Baker Ryan S.
+Category: cs.HC
+Year: 2019
+Abstract: The development of real-time affect detection models often depends upon obtaining annotated data for supervised learning by employing human experts to label the student data. One open question in annotating affective data for affect detection is whether the labelers (i.e., human experts) need to be socio-culturally similar to the students being lab...
+
+#3
+ID: paper_5640
+Vector score: 0.8609
+Title: Deep Learning for Human Affect Recognition: Insights and New   Developments
+Authors: Rouast Philipp V., Adam Marc T. P., Chiong Raymond
+Category: cs.LG
+Year: 2019
+Abstract: Automatic human affect recognition is a key step towards more natural human-computer interaction. Recent trends include recognition in the wild using a fusion of audiovisual and physiological sensors, a challenging setting for conventional machine learning algorithms. Since 2010, novel deep learning algorithms have been applied increasingly in this...
+
+#4
+ID: paper_5595
+Vector score: 0.8601
+Title: SEWA DB: A Rich Database for Audio-Visual Emotion and Sentiment Research   in the Wild
+Authors: Kossaifi Jean, Walecki Robert, Panagakis Yannis, Shen Jie, Schmitt Maximilian, Ringeval Fabien, Han Jing, Pandit Vedhas, Toisoul Antoine, Schuller Bjorn
+Category: cs.HC
+Year: 2019
+Abstract: Natural human-computer interaction and audio-visual human behaviour sensing systems, which would achieve robust performance in-the-wild are more needed than ever as digital devices are increasingly becoming an indispensable part of our life. Accurately annotated real-world data are the crux in devising such systems. However, existing databases usua...
+
+#5
+ID: paper_5536
+Vector score: 0.8572
+Title: Sentiment Analysis of Czech Texts: An Algorithmic Survey
+Authors: Çano Erion, Bojar Ondřej
+Category: cs.CL
+Year: 2019
+Abstract: In the area of online communication, commerce and transactions, analyzing sentiment polarity of texts written in various natural languages has become crucial. While there have been a lot of contributions in resources and studies for the English language, "smaller" languages like Czech have not received much attention. In this survey, we explore the...
+
+====================================================================================================
+Top-5 Hybrid RRF results
+====================================================================================================
+
+#1
+ID: paper_5896
+RRF score: 0.0328
+Title: Emotion Detection using Data Driven Models
+Authors: S Naveenkumar K, R Vinayakumar, KP Soman
+Category: cs.CL
+Year: 2019
+Abstract: Text is the major method that is used for communication now a days, each and every day lots of text are created. In this paper the text data is used for the classification of the emotions. Emotions are the way of expression of the persons feelings which has an high influence on the decision making tasks. Datasets are collected which are available p...
+
+#2
+ID: paper_7592
+RRF score: 0.0308
+Title: Sharing emotions at scale: The Vent dataset
+Authors: Lykousas Nikolaos, Patsakis Costantinos, Kaltenbrunner Andreas, Gómez Vicenç
+Category: cs.SI
+Year: 2019
+Abstract: The continuous and increasing use of social media has enabled the expression of human thoughts, opinions, and everyday actions publicly at an unprecedented scale. We present the Vent dataset, the largest annotated dataset of text, emotions, and social connections to date. It comprises more than 33 millions of posts by nearly a million of users toge...
+
+#3
+ID: paper_6004
+RRF score: 0.0286
+Title: Reverse-Engineering Satire, or "Paper on Computational Humor Accepted   Despite Making Serious Advances"
+Authors: West Robert, Horvitz Eric
+Category: cs.AI
+Year: 2019
+Abstract: Humor is an essential human trait. Efforts to understand humor have called out links between humor and the foundations of cognition, as well as the importance of humor in social engagement. As such, it is a promising and important subject of study, with relevance for artificial intelligence and human-computer interaction. Previous computational wor...
+
+#4
+ID: paper_6532
+RRF score: 0.0285
+Title: Semi-interactive Attention Network for Answer Understanding in   Reverse-QA
+Authors: Yin Qing, Luo Guan, Zhu Xiaodong, Hu Qinghua, Wu Ou
+Category: cs.CL
+Year: 2019
+Abstract: Question answering (QA) is an important natural language processing (NLP) task and has received much attention in academic research and industry communities. Existing QA studies assume that questions are raised by humans and answers are generated by machines. Nevertheless, in many real applications, machines are also required to determine human nee...
+
+#5
+ID: paper_6854
+RRF score: 0.0266
+Title: Machine learning for the recognition of emotion in the speech of couples   in psychotherapy using the Stanford Suppes Brain Lab Psychotherapy Dataset
+Authors: Crangle Colleen E., Wang Rui, Perreau-Guimaraes Marcos, Nguyen Michelle U., Nguyen Duc T., Suppes Patrick
+Category: cs.SD
+Year: 2019
+Abstract: The automatic recognition of emotion in speech can inform our understanding of language, emotion, and the brain. It also has practical application to human-machine interactive systems. This paper examines the recognition of emotion in naturally occurring speech, where there are no constraints on what is said or the emotions expressed. This task is ...
+
+====================================================================================================
+RRF k comparison for query: BERT fine-tuning
+====================================================================================================
+
+RRF with k=60:
+1. [0.0301] Generative Adversarial Networks for Financial Trading Strategies   Fine-Tuning and Combination
+2. [0.0164] Assessing BERT's Syntactic Abilities
+3. [0.0164] Efficient Evolutionary Methods for Game Agent Optimisation: Model-Based   is Best
+4. [0.0161] Passage Re-ranking with BERT
+5. [0.0161] Evolutionarily-Curated Curriculum Learning for Deep Reinforcement   Learning Agents
+
+RRF with k=1:
+1. [0.5000] Assessing BERT's Syntactic Abilities
+2. [0.5000] Efficient Evolutionary Methods for Game Agent Optimisation: Model-Based   is Best
+3. [0.3333] Passage Re-ranking with BERT
+4. [0.3333] Evolutionarily-Curated Curriculum Learning for Deep Reinforcement   Learning Agents
+5. [0.2778] Generative Adversarial Networks for Financial Trading Strategies   Fine-Tuning and Combination

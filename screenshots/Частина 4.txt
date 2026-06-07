@@ -1,0 +1,306 @@
+
+(.venv) PS C:\Projects\NoSql\Bogdan-Koretska_nosql_2> python scripts/05_chunking.py
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Preparing longest articles...
+Selected longest articles: 30
+Abstract word count statistics:
+count     30.000000
+mean     314.366667
+std       30.062559
+min      302.000000
+25%      304.000000
+50%      306.000000
+75%      314.000000
+max      469.000000
+Name: abstract_word_count, dtype: float64
+
+Fixed chunks count: 170
+Semantic chunks count: 126
+Index already exists: arxiv-chunks-fixed
+Index already exists: arxiv-chunks-semantic
+
+Uploading 170 chunks to arxiv-chunks-fixed
+Uploading to arxiv-chunks-fixed: 100%|████████████████████████████████████████████████████████████████████████████████| 6/6 [00:54<00:00,  9.12s/it]
+
+Uploading 126 chunks to arxiv-chunks-semantic
+Uploading to arxiv-chunks-semantic: 100%|█████████████████████████████████████████████████████████████████████████████| 4/4 [00:51<00:00, 12.99s/it]
+
+Index stats:
+arxiv-chunks-fixed {'dimension': 768,
+ 'index_fullness': 0.0,
+ 'namespaces': {'': {'vector_count': 170}},
+ 'total_vector_count': 170}
+arxiv-chunks-semantic {'dimension': 768,
+ 'index_fullness': 0.0,
+ 'namespaces': {'': {'vector_count': 126}},
+ 'total_vector_count': 126}
+
+==========================================================================================
+Search in arxiv-chunks-fixed
+Query: neural network image classification
+==========================================================================================
+
+#1
+Score: 0.8122
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 3.0
+Chunk text: set of synthetic networks was split in a training set of 70 percent of the networks, and a test set of 30 percent of the networks. The resulting classifier was then applied to the second set of synthetic networks. We compare our method with Oddball, a widely used method for anomaly detection in networks, as well as to random classification. While Oddball outperforms random classification, both our...
+
+#2
+Score: 0.8059
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: large transaction amounts, rings of large payments, and cliques of accounts. There are many methods available which detect such specific structures in networks. Here we introduce a method which is able to detect previously unspecified anomalies in networks. The method is based on a combination of features from network comparison and spectral analysis as well as local statistics, yielding 140 main ...
+
+#3
+Score: 0.7892
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 0.0
+Chunk text: Anomaly Detection in Networks with Application to Financial Transaction Networks [SEP] This paper is motivated by the task of detecting anomalies in networks of financial transactions, with accounts as nodes and a directed weighted edge between two nodes denoting a money transfer. The weight of the edge is the transaction amount. Examples of anomalies in networks include long paths of large transa...
+
+#4
+Score: 0.7794
+Title: Ages and Masses of 0.64 million Red Giant Branch stars from the LAMOST   Galactic Spectroscopic Survey
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: spacing derived from the spectra with a machine learning method based on kernel principal component analysis (KPCA). Cross-validation suggests our method is capable of distinguishing RC from RGB stars with only 2 per cent contamination rate for stars with signal-to-noise ratio (SNR) higher than 50. The age and mass of these RGB stars are determined from their LAMOST spectra with KPCA method by tak...
+
+#5
+Score: 0.7748
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 2.0
+Chunk text: main features. We then use a simple feature sum method, as well as a random forest method, in order to classify nodes as normal or anomalous. We test the method first on synthetic networks which we generated, and second on a set of synthetic networks which were generated without the methods team having access to the ground truth. The first set of synthetic networks was split in a training set of 7...
+
+==========================================================================================
+Search in arxiv-chunks-semantic
+Query: neural network image classification
+==========================================================================================
+
+#1
+Score: 0.8075
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 2.0
+Chunk text: The first set of synthetic networks was split in a training set of 70 percent of the networks, and a test set of 30 percent of the networks. The resulting classifier was then applied to the second set of synthetic networks. We compare our method with Oddball, a widely used method for anomaly detection in networks, as well as to random classification. While Oddball outperforms random classification...
+
+#2
+Score: 0.8025
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: The method is based on a combination of features from network comparison and spectral analysis as well as local statistics, yielding 140 main features. We then use a simple feature sum method, as well as a random forest method, in order to classify nodes as normal or anomalous. We test the method first on synthetic networks which we generated, and second on a set of synthetic networks which were g...
+
+#3
+Score: 0.7989
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 0.0
+Chunk text: Anomaly Detection in Networks with Application to Financial Transaction   Networks [SEP] This paper is motivated by the task of detecting anomalies in networks of financial transactions, with accounts as nodes and a directed weighted edge between two nodes denoting a money transfer. The weight of the edge is the transaction amount. Examples of anomalies in networks include long paths of large tran...
+
+#4
+Score: 0.7651
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine   Transitions : A Pointing Survey Toward Central Regions
+Category: astro-ph
+Year: 2007.0
+Chunk number: 1.0
+Chunk text: We found close relation between the intensities of the HCN and N2H+ lines. This implies that the HCN is not much depleted in the central regions of the cores. In some cores, the HCN spectra show different sign of asymmetry from other molecular lines. A few cores show various signs of asymmetry in individual HCN hyperfine lines....
+
+#5
+Score: 0.7640
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 3.0
+Chunk text: On the test set, the random forest outperforms feature sum, whereas on the second synthetic data set, initially feature sum tends to pick up more anomalies than random forest, with this behaviour reversing for lower-scoring anomalies. In all cases, the top 2 percent of flagged anomalies contained on average over 90 percent of the planted anomalies....
+
+==========================================================================================
+Search in arxiv-chunks-fixed
+Query: quantum field theory and gravity
+==========================================================================================
+
+#1
+Score: 0.7899
+Title: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: by a planar flow in the normal plane, we derive most of our results in the context of a toy model for planar fluid flow. We then generalize our results to include the effects of field-line curvature. We show that the type of flow is determined by the two non-zero eigenvalues of the gradient of the normalized magnetic field. The eigenvalue difference quantifies the local rate of squeezing or coilin...
+
+#2
+Score: 0.7817
+Title: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 5.0
+Chunk text: make around one another. $\mathrm{N_c}$ can be useful for the study of flux rope instabilities, such as the kink instability, and can be used in the detection of flux ropes....
+
+#3
+Score: 0.7627
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine   Transitions : A Pointing Survey Toward Central Regions
+Category: astro-ph
+Year: 2007.0
+Chunk number: 5.0
+Chunk text: L1197 are found to show higher blue to red ratio in the HCN hyperfine line along the lower opacity, suggesting that infall speed becomes higher toward the center....
+
+#4
+Score: 0.7561
+Title: Abundances and kinematics of carbon-enhanced metal-poor stars in the   Galactic halo*; A new classification scheme based on Sr and Ba
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 5.0
+Chunk text: The Sr/Ba ratio is also a powerful astro-nuclear indicator, as AGB stars exhibit very different Sr/Ba ratios, compared to fast rotating massive stars and NSM, and it is fairly unbiased by NLTE and 3D corrections.(abridged)...
+
+#5
+Score: 0.7535
+Title: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 2.0
+Chunk text: eigenvalue difference quantifies the local rate of squeezing or coiling of neighboring field lines, which we relate to standard notions of fluid vorticity and shear. The resulting squeezing rate can be used in the detection of null points, hyperbolic flux tubes and current sheets. Once integrated along field lines, that rate gives a squeeze factor, which is an approximation to the squashing factor...
+
+==========================================================================================
+Search in arxiv-chunks-semantic
+Query: quantum field theory and gravity
+==========================================================================================
+
+#1
+Score: 0.7573
+Title: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 0.0
+Chunk text: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines [SEP] We study the properties of the local transverse deviations of magnetic field lines at a fixed moment in time. Those deviations "evolve" smoothly in a plane normal to the field-line direction as one moves that plane along the field line. Since the evolution can be described by a planar flow in the n...
+
+#2
+Score: 0.7571
+Title: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: We show that the type of flow is determined by the two non-zero eigenvalues of the gradient of the normalized magnetic field. The eigenvalue difference quantifies the local rate of squeezing or coiling of neighboring field lines, which we relate to standard notions of fluid vorticity and shear. The resulting squeezing rate can be used in the detection of null points, hyperbolic flux tubes and curr...
+
+#3
+Score: 0.7507
+Title: The Evolution of Dark Matter Halo Properties in Clusters, Filaments,   Sheets and Voids
+Category: astro-ph
+Year: 2007.0
+Chunk number: 0.0
+Chunk text: The Evolution of Dark Matter Halo Properties in Clusters, Filaments,   Sheets and Voids [SEP] We use a series of N-body simulations of the LCDM cosmology to investigate the redshift evolution since z=1 of the properties and alignment with the large-scale structure of haloes in clusters, filaments, sheets and voids....
+
+#4
+Score: 0.7497
+Title: Abundances and kinematics of carbon-enhanced metal-poor stars in the   Galactic halo*; A new classification scheme based on Sr and Ba
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 3.0
+Chunk text: The Sr/Ba ratio can also be used for distinguishing CEMP-s,-r/s and -no stars. The Sr/Ba ratio is also a powerful astro-nuclear indicator, as AGB stars exhibit very different Sr/Ba ratios, compared to fast rotating massive stars and NSM, and it is fairly unbiased by NLTE and 3D corrections.(abridged)...
+
+#5
+Score: 0.7479
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine   Transitions : A Pointing Survey Toward Central Regions
+Category: astro-ph
+Year: 2007.0
+Chunk number: 1.0
+Chunk text: We found close relation between the intensities of the HCN and N2H+ lines. This implies that the HCN is not much depleted in the central regions of the cores. In some cores, the HCN spectra show different sign of asymmetry from other molecular lines. A few cores show various signs of asymmetry in individual HCN hyperfine lines....
+
+==========================================================================================
+Search in arxiv-chunks-fixed
+Query: reinforcement learning decision making
+==========================================================================================
+
+#1
+Score: 0.7660
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 3.0
+Chunk text: set of synthetic networks was split in a training set of 70 percent of the networks, and a test set of 30 percent of the networks. The resulting classifier was then applied to the second set of synthetic networks. We compare our method with Oddball, a widely used method for anomaly detection in networks, as well as to random classification. While Oddball outperforms random classification, both our...
+
+#2
+Score: 0.7660
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: large transaction amounts, rings of large payments, and cliques of accounts. There are many methods available which detect such specific structures in networks. Here we introduce a method which is able to detect previously unspecified anomalies in networks. The method is based on a combination of features from network comparison and spectral analysis as well as local statistics, yielding 140 main ...
+
+#3
+Score: 0.7619
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 4.0
+Chunk text: While Oddball outperforms random classification, both our feature sum method and our random forest method outperform Oddball. On the test set, the random forest outperforms feature sum, whereas on the second synthetic data set, initially feature sum tends to pick up more anomalies than random forest, with this behaviour reversing for lower-scoring anomalies. In all cases, the top 2 percent of flag...
+
+#4
+Score: 0.7571
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 0.0
+Chunk text: Anomaly Detection in Networks with Application to Financial Transaction Networks [SEP] This paper is motivated by the task of detecting anomalies in networks of financial transactions, with accounts as nodes and a directed weighted edge between two nodes denoting a money transfer. The weight of the edge is the transaction amount. Examples of anomalies in networks include long paths of large transa...
+
+#5
+Score: 0.7544
+Title: Coiling and Squeezing: Properties of the Local Transverse Deviations of   Magnetic Field Lines
+Category: astro-ph.SR
+Year: 2019.0
+Chunk number: 5.0
+Chunk text: make around one another. $\mathrm{N_c}$ can be useful for the study of flux rope instabilities, such as the kink instability, and can be used in the detection of flux ropes....
+
+==========================================================================================
+Search in arxiv-chunks-semantic
+Query: reinforcement learning decision making
+==========================================================================================
+
+#1
+Score: 0.7644
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 2.0
+Chunk text: The first set of synthetic networks was split in a training set of 70 percent of the networks, and a test set of 30 percent of the networks. The resulting classifier was then applied to the second set of synthetic networks. We compare our method with Oddball, a widely used method for anomaly detection in networks, as well as to random classification. While Oddball outperforms random classification...
+
+#2
+Score: 0.7614
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 3.0
+Chunk text: On the test set, the random forest outperforms feature sum, whereas on the second synthetic data set, initially feature sum tends to pick up more anomalies than random forest, with this behaviour reversing for lower-scoring anomalies. In all cases, the top 2 percent of flagged anomalies contained on average over 90 percent of the planted anomalies....
+
+#3
+Score: 0.7612
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 0.0
+Chunk text: Anomaly Detection in Networks with Application to Financial Transaction   Networks [SEP] This paper is motivated by the task of detecting anomalies in networks of financial transactions, with accounts as nodes and a directed weighted edge between two nodes denoting a money transfer. The weight of the edge is the transaction amount. Examples of anomalies in networks include long paths of large tran...
+
+#4
+Score: 0.7576
+Title: Anomaly Detection in Networks with Application to Financial Transaction   Networks
+Category: stat.AP
+Year: 2019.0
+Chunk number: 1.0
+Chunk text: The method is based on a combination of features from network comparison and spectral analysis as well as local statistics, yielding 140 main features. We then use a simple feature sum method, as well as a random forest method, in order to classify nodes as normal or anomalous. We test the method first on synthetic networks which we generated, and second on a set of synthetic networks which were g...
+
+#5
+Score: 0.7440
+Title: Asteroid pairs: a complex picture
+Category: astro-ph.EP
+Year: 2019.0
+Chunk number: 2.0
+Chunk text: We found that 86 of the 93 studied pairs follow the trend of primary rotation period vs mass ratio that was found by Pravec et al. (2010). Of the 7 outliers, 3 appear insignificant (may be due to our uncertain or incomplete knowledge), but 4 are high mass ratio pairs that were unpredicted by the theory of asteroid pair formation by rotational fission. We discuss a (remotely) possible way that they...
