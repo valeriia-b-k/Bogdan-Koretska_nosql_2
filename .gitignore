@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Data and generated embeddings
+data/
+embeddings/
+
+# Kaggle dataset files
+arxiv.zip
+arxiv-metadata-oai-snapshot.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
